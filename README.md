@@ -7,7 +7,7 @@
 ---
 
 ## 👨‍💻 About Me
-- 🎓 2nd Year Software Engineering student at **SLIIT**
+- 🎓 3rd Year Software Engineering student at **SLIIT**
 - 💻 Interested in **Web Development, Mobile Apps & UI/UX**
 - 🚀 Building real-world projects using **MERN & Android**
 - 🌱 Currently improving **System Design & Clean Code**
