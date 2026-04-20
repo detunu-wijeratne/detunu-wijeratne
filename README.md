@@ -82,7 +82,7 @@
 ---
 
 ## 🌐 Connect With Me
-- 💼 LinkedIn: www.linkedin.com/in/detunu-wijeratne-268a28212
+- 💼 LinkedIn: www.linkedin.com/in/detunu-wijeratne
 - 📧 Email: detunuw07@gmail.com
 - 🌍 Portfolio: coming soon
 
