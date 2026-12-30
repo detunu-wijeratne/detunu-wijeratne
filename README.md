@@ -101,6 +101,11 @@
 
 ---
 
+### 🛠️ Fixora — Home Service Booking Mobile App
+> A cross-platform home-service booking application supporting customer and provider workflows, bookings, chat, reviews, and real-time updates.
+
+**Tech:** React Native · Expo Router · TypeScript · Firebase · Cloudinary · Figma
+
 ### 🏭 TNR Steel ERP System
 > A web-based ERP system designed to manage factory workflows, inventory, suppliers, direct buyers, requests, sales, and employees.
 
