@@ -1,180 +1,139 @@
-<h1 align="center">
-  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Detunu Wijeratne
-</h1>
+\<h1 align="center">Hey \<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif)" height="30px" width="30px"> I'm Detunu Wijeratne\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;UI%2FUX+Designer;Android+Developer;AI-Assisted+Developer;Tech+Creator" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;UI%2FUX+Designer;Android+Developer;AI-Assisted+Developer;Tech+Creator](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=22\&duration=2800\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;UI%2FUX+Designer;Android+Developer;AI-Assisted+Developer;Tech+Creator)" />
+\</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/detunu-wijeratne">
-    <img src="https://img.shields.io/badge/LinkedIn-Detunu%20Wijeratne-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:detunuw07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-detunuw07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://detunu-wijeratne.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+\<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Banner" width="100%" />
 
----
+## 📌 About Me
 
-## 👨‍💻 About Me
+\<p align="center">
+&#x20; \<em>💻 Software Engineering undergraduate at SLIIT passionate about building full-stack applications, mobile experiences, intuitive interfaces, and AI-powered solutions.\</em>
+\</p>
 
-I'm a **BSc (Hons) in Information Technology undergraduate at SLIIT**, passionate about building practical software, intuitive user experiences, and technology-driven solutions.
-
-- 🎓 Studying **BSc (Hons) in Information Technology** at SLIIT
-- 💻 Full-stack developer focused on **MERN, Java & Spring Boot**
-- 📱 Building **Android applications with Kotlin**
-- 🎨 Interested in **UI/UX design and digital experiences**
-- 🤖 Exploring **AI-assisted development and AI-powered applications**
-- 🚀 Experienced in building real-world academic and personal projects
-- 🧠 Currently improving **system design, clean architecture & software engineering practices**
-- 🇱🇰 Based in **Sri Lanka**
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Full--Stack%20Developer-58A6FF?style=for-the-badge](https://img.shields.io/badge/Full--Stack%20Developer-58A6FF?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/UI%2FUX%20Designer-58A6FF?style=for-the-badge](https://img.shields.io/badge/UI%2FUX%20Designer-58A6FF?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Android%20Developer-58A6FF?style=for-the-badge](https://img.shields.io/badge/Android%20Developer-58A6FF?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI%20Explorer-58A6FF?style=for-the-badge](https://img.shields.io/badge/AI%20Explorer-58A6FF?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🛠️ Languages & Technologies
+## 📊 GitHub Stats & Trophies
 
-### 💻 Programming Languages
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stats?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" alt="Detunu Wijeratne's GitHub Stats" width="49%" />
+&#x20; \<img src="[https://streak-stats.demolab.com/?user=detunu-wijeratne&theme=nightowl&hide_border=true&cache_seconds=86400](https://streak-stats.demolab.com/?user=detunu-wijeratne\&theme=nightowl\&hide_border=true\&cache_seconds=86400)" alt="Detunu Wijeratne's GitHub Streak" width="49%" />
+\</p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,kotlin&perline=5" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stack?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" alt="Top Languages" width="100%" />
+\</p>
 
-### 🎨 Frontend Development
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/stats?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" alt="Detunu Wijeratne's GitHub Statistics" width="100%" />
+\</p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&perline=5" />
-</p>
+\<p align="center">
+&#x20; \<img height="280em" src="[https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" alt="Detunu Wijeratne's GitHub Activity" width="100%" />
+\</p>
 
-### ⚙️ Backend Development
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring&perline=5" />
-</p>
+## 🛠️ Languages & Tools
 
-### 🗄️ Databases & Services
+> ## 💻 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=5" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg)" alt="Kotlin" width="48" height="48" style="margin: 4px;" />
+\</p>
 
-### 📱 Mobile Development
+> ## 🎨 Frontend
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin&perline=5" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg)" alt="React" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)" alt="HTML5" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)" alt="CSS3" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg](https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg)" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
+\</p>
 
-### 🔧 Tools & Platforms
+> ## ⚙️ Backend
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&perline=5" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg)" alt="Node.js" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg)" alt="Express.js" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg)" alt="Spring Boot" width="48" height="48" style="margin: 4px;" />
+\</p>
+
+> ## 🗄️ Database & Services
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg)" alt="Firebase" width="48" height="48" style="margin: 4px;" />
+\</p>
+
+> ## 📱 Mobile Development
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg)" alt="Android" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg)" alt="Kotlin" width="48" height="48" style="margin: 4px;" />
+\</p>
+
+> ## 🔧 Tools
+
+\<p align="center">
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" alt="Git" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/github/github-icon.svg](https://www.vectorlogo.zone/logos/github/github-icon.svg)" alt="GitHub" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg](https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg)" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/figma/figma-icon.svg](https://www.vectorlogo.zone/logos/figma/figma-icon.svg)" alt="Figma" width="48" height="48" style="margin: 4px;" />
+&#x20; \<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" alt="Postman" width="48" height="48" style="margin: 4px;" />
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏭 TNR Steel — ERP System
-
-A web-based ERP and factory workflow management system designed to manage inventory, suppliers, sales, employees, direct buyers, and production-related material requests.
-
-**Tech Stack:** `MERN Stack` · `REST APIs` · `MongoDB`
-
----
-
-### 🏠 UniStay — Student Boarding & Living Hub
-
-A full-stack platform designed to simplify student accommodation and boarding management. Worked as a **team leader** and contributed to the development of multiple core features across the application.
-
-**Tech Stack:** `MongoDB` · `Express.js` · `React` · `Node.js`
+\<p align="center">
+&#x20; \<a href="[https://github.com/detunu-wijeratne](https://github.com/detunu-wijeratne)">
+&#x20;   \<img src="[https://img.shields.io/badge/🏭%20TNR%20Steel-ERP%20System-58A6FF?style=for-the-badge](https://img.shields.io/badge/🏭%20TNR%20Steel-ERP%20System-58A6FF?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/detunu-wijeratne](https://github.com/detunu-wijeratne)">
+&#x20;   \<img src="[https://img.shields.io/badge/🏠%20UniStay-Student%20Platform-58A6FF?style=for-the-badge](https://img.shields.io/badge/🏠%20UniStay-Student%20Platform-58A6FF?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/detunu-wijeratne](https://github.com/detunu-wijeratne)">
+&#x20;   \<img src="[https://img.shields.io/badge/📱%20Wellness-Android%20App-58A6FF?style=for-the-badge](https://img.shields.io/badge/📱%20Wellness-Android%20App-58A6FF?style=for-the-badge)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### 📱 Personal Wellness & Daily Health Tracker
+## 🔗 Connect with Me
 
-An Android application focused on helping users maintain daily habits through features such as mood tracking, hydration tracking, and personal wellness activities.
+\<p align="center">   \<a href="[https://www.linkedin.com/in/detunu-wijeratne](https://www.linkedin.com/in/detunu-wijeratne)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg)" alt="LinkedIn" width="45" height="45" style="margin: 0 8px;" />   \</a>   \<a href="mailto\:detunuw07\@gmail.com" target="\_blank">     \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg)" alt="Gmail" width="45" height="45" style="margin: 0 8px;" />   \</a> \</p>
 
-**Tech Stack:** `Kotlin` · `Android` · `Firebase`
-
----
-
-### 🤖 AI Content & Media Projects
-
-Exploring AI-powered creative workflows including AI-generated visuals, video content, digital media concepts, and AI-assisted development.
-
-**Tools & Technologies:** `Generative AI` · `AI Development Tools` · `Creative AI`
+\<p align="center">   \<a href="[https://detunu-wijeratne.netlify.app](https://detunu-wijeratne.netlify.app)">     \<img src="[https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Portfolio-58A6FF?style=for-the-badge](https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Portfolio-58A6FF?style=for-the-badge)" alt="Portfolio" />   \</a> \</p>
 
 ---
 
-## 📊 GitHub Statistics
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" />
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" />
+&#x20; \<img alt="GitHub Activity" src="[https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne&theme=github-dark&mode=dark](https://www.gitskins.com/api/section/heatmap?username=detunu-wijeratne\&theme=github-dark\&mode=dark)" width="100%" />
+\</picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=detunu-wijeratne&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=detunu-wijeratne&theme=tokyonight&hide_border=true" width="49%" />
-</p>
+\<br>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=detunu-wijeratne&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" />
-</p>
+\<p align="center">
+&#x20; \<i>Building. Learning. Creating. Improving.\</i>
+\</p>
 
----
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=detunu-wijeratne&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/detunu-wijeratne/detunu-wijeratne/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-## 🎯 What I'm Currently Working On
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Development-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software%20Engineering-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI%2FUX%20Design-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Android%20Development-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%20Development-58A6FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/System%20Design-58A6FF?style=for-the-badge" />
-</p>
-
----
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/detunu-wijeratne">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" width="45" height="45" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:detunuw07@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" width="45" height="45" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://detunu-wijeratne.netlify.app">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Portfolio-58A6FF?style=for-the-badge" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Building. Learning. Creating. Improving.</i>
-</p>
-
-<p align="center">
-  ⭐ If you find my projects interesting, feel free to explore my repositories!
-</p>
+\<p align="center">
+&#x20; \<sub>Detunu Wijeratne · Software Engineering Undergraduate · Sri Lanka\</sub>
+\</p>
