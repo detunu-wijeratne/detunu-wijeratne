@@ -14,10 +14,13 @@
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=detunu-wijeratne&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Detunu Wijeratne's GitHub Streak" />
+</p>
+
+<p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=detunu-wijeratne">
-    <img src="https://www.gitskins.com/api/section/stats?username=detunu-wijeratne&theme=github-dark&mode=dark" alt="Detunu Wijeratne's GitHub Stats" width="49%" />
+    <img src="https://www.gitskins.com/api/section/stats?username=detunu-wijeratne&theme=github-dark&mode=dark" alt="Detunu Wijeratne's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=detunu-wijeratne&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Detunu Wijeratne's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
